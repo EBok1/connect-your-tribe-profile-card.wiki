@@ -17,5 +17,5 @@
 Je leert met Node je visitekaart server-side te maken.
 
 ### Voor deze leertaak gelden de gedragscriteria:
-M: Je combineert aangeboden principes en conventies op het gebied van frontend, interface design en vormgeving <br>
-S: Je draagt verantwoording voor eigen resultaten, verwerkt ontvangen feedback en wijst teamleden op hun verantwoording
+P: Je bedenkt en implementeert complexere frontend code en gebruikt daarbij API's en databases <br>
+L: Je kent eigen capaciteiten en beperkingen, vergelijkt dit met het vermogen van anderen en maakt dit bespreekbaar
