@@ -13,9 +13,9 @@
 
 ***
 
-### Doel van deze opdracht:
+- ### Doel van deze opdracht:
 Je leert met Node je visitekaart server-side te maken.
 
-### Voor deze leertaak gelden de gedragscriteria:
+- ### Voor deze leertaak gelden de gedragscriteria:
 P: Je bedenkt en implementeert complexere frontend code en gebruikt daarbij API's en databases <br>
 L: Je kent eigen capaciteiten en beperkingen, vergelijkt dit met het vermogen van anderen en maakt dit bespreekbaar
